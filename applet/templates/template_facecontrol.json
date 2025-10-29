@@ -1,0 +1,22 @@
+curl --request POST 'https://api.runcomfy.net/prod/v1/deployments/4b179577-10d9-4309-bf61-af0e1472945d/inference' \
+  --header 'Authorization: Bearer YOUR_API_TOKEN' \
+  --header 'Content-Type: application/json' \
+  --data '{
+  "overrides": {
+    "413": {
+      "inputs": {
+        "image": "https://example.com/new-image.jpg or data:image/jpeg;base64,/9j/4AAQSkZJRgA..."
+      }
+    },
+    "555": {
+      "inputs": {
+        "video": "https://example.com/new-video.mp4"
+      }
+    },
+    "558": {
+      "inputs": {
+        "prompt": "futuristic cityscape (Use the exact input field in API_JSON)"
+      }
+    }
+  }
+}'

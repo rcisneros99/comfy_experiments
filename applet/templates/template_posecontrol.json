@@ -1,0 +1,22 @@
+curl --request POST 'https://api.runcomfy.net/prod/v1/deployments/fbd2f228-a80e-4196-8eb9-19cbe7f25b0d/inference' \
+  --header 'Authorization: Bearer YOUR_API_TOKEN' \
+  --header 'Content-Type: application/json' \
+  --data '{
+  "overrides": {
+    "78": {
+      "inputs": {
+        "image": "https://example.com/new-image.jpg or data:image/jpeg;base64,/9j/4AAQSkZJRgA..."
+      }
+    },
+    "111": {
+      "inputs": {
+        "prompt": "Put the sloth with the sleeveless chacket and blue wrists and a chef'"'"'s hat from image1 into the position of image2, from the point of view from inside the oven into the kitchen"
+      }
+    },
+    "180": {
+      "inputs": {
+        "image": "https://example.com/new-image.jpg or data:image/jpeg;base64,/9j/4AAQSkZJRgA..."
+      }
+    }
+  }
+}'

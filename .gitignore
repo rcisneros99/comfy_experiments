@@ -1,0 +1,6 @@
+# Ignore environment files anywhere in the repo
+.env
+.env.*
+**/.env
+**/.env.*
+
